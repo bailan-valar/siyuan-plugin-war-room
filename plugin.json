@@ -1,0 +1,17 @@
+{
+    "name": "siyuan-plugin-war-room",
+    "version": "v0.1.0",
+    "author": "IAM",
+    "url": "https://github.com/example/siyuan-plugin/example",
+    "displayName": {
+        "default": "WarRoom",
+        "zh_CN": "作战室"
+    },
+    "description": {
+        "default": "example",
+        "zh_CN": "example"
+    },
+    "readme": {
+        "default": "README.md"
+    }
+}
